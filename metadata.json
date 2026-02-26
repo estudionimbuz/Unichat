@@ -1,0 +1,5 @@
+{
+  "name": "Unichat",
+  "description": "A unified workspace wrapper for WhatsApp, Discord, and more.",
+  "requestFramePermissions": []
+}
